@@ -1,0 +1,26 @@
+{
+  "id": "/lecturas/",
+  "name": "Lecturas de Malanda",
+  "short_name": "Lecturas",
+  "description": "Escritos y artículos de opinión",
+  "start_url": "/lecturas/",
+  "scope": "/lecturas/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f1f1",
+  "theme_color": "#17365d",
+  "icons": [
+    {
+      "src": "/lecturas/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lecturas/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
